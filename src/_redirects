@@ -1,0 +1,5 @@
+# Legacy URLs for Amata Vihara, whose site now lives at https://amatavihara.org
+# See https://developers.cloudflare.com/pages/configuration/redirects/
+/amata https://amatavihara.org 301
+/amata/ https://amatavihara.org 301
+/amata/* https://amatavihara.org/:splat 301

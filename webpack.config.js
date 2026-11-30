@@ -43,6 +43,8 @@ module.exports = {
         { from: "src/favicon.ico", to: "favicon.ico", noErrorOnMissing: true },
         { from: "src/apple-touch-icon.png", to: "apple-touch-icon.png", noErrorOnMissing: true },
         { from: "src/robots.txt", to: "robots.txt" },
+        // Cloudflare Pages redirect rules: https://developers.cloudflare.com/pages/configuration/redirects/
+        { from: "src/_redirects", to: "_redirects", toType: "file", noErrorOnMissing: true },
       ],
     }),
     new SitemapPlugin({
